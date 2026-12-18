@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POWER HOUSE GYM | No Pain, No Gain - Train Like A Beast</title>
+<meta name="description" content="Best gym in Halalpur. Professional trainers, modern equipment, separate timing. First day free trial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">POWER<span>HOUSE</span> GYM</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#services">Services</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#plans">Plans</a>
+    <a href="#timing">Timing</a>
+    <a href="#bmi">BMI</a>
+    <a href="#contact">Contact</a>
+    <a href="#join" class="btn btn-sm">Join Now</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <span class="badge">FIRST DAY FREE TRIAL</span>
+    <p class="tag">No Pain, No Gain - Train Like A Beast</p>
+    <h1>TRAIN HARD.<br>STAY STRONG.</h1>
+    <p class="sub">Best Gym In Halalpur &bull; Professional Trainers &bull; Modern Equipment &bull; Separate Timing</p>
+    <div class="cta">
+      <a href="#join" class="btn">Join Now - Book FREE Trial</a>
+      <a href="#plans" class="btn btn-line">View Plans</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="title">OUR SERVICES</h2>
+  <div class="grid g3">
+    <article class="card svc"><div class="pic p1"><b>🏋️</b></div><h3>Weight Training</h3><p>Modern Machines, Dumbbells, Rods</p></article>
+    <article class="card svc"><div class="pic p2"><b>🏃</b></div><h3>Cardio Zone</h3><p>Treadmill, Cycle, Cross Trainer</p></article>
+    <article class="card svc"><div class="pic p3"><b>💪</b></div><h3>Personal Training</h3><p>1-on-1 Trainer, Full Focus</p></article>
+    <article class="card svc"><div class="pic p4"><b>🥗</b></div><h3>Diet Plan</h3><p>Custom Diet For Weight Loss / Muscle Gain</p></article>
+    <article class="card svc"><div class="pic p5"><b>🥊</b></div><h3>Boxing / MMA Training</h3><p>Learn Self Defence</p></article>
+    <article class="card svc"><div class="pic p6"><b>🧘</b></div><h3>Yoga &amp; Stretching</h3><p>Flexibility, Recovery</p></article>
+  </div>
+</section>
+
+<section id="trainers" class="alt">
+  <h2 class="title">OUR TRAINERS</h2>
+  <div class="grid g3">
+    <article class="card tr"><div class="avatar">HC</div><h3>Head Coach</h3><p>10 Years Experience</p><p class="y">Strength Training Expert</p></article>
+    <article class="card tr"><div class="avatar">CC</div><h3>Cardio Coach</h3><p class="y">Weight Loss Specialist</p></article>
+    <article class="card tr"><div class="avatar">DC</div><h3>Diet Coach</h3><p class="y">Nutrition &amp; Diet Expert</p></article>
+  </div>
+</section>
+
+<section id="plans">
+  <h2 class="title">MEMBERSHIP PLANS</h2>
+  <div class="grid g3 plans">
+    <article class="card plan">
+      <h3>Monthly Plan</h3>
+      <div class="price">Rs. 3000 <small>/ Month</small></div>
+      <ul><li>Full Access</li><li>All Equipment</li><li>Locker</li></ul>
+      <button class="btn pick" data-plan="Monthly Plan - Rs. 3000">Join This Plan</button>
+    </article>
+    <article class="card plan hot">
+      <span class="ribbon">MOST POPULAR</span>
+      <h3>3 Months Plan</h3>
+      <div class="price">Rs. 7500</div>
+      <ul><li>Full Access</li><li>1 Diet Plan FREE</li></ul>
+      <button class="btn pick" data-plan="3 Months Plan - Rs. 7500">Join This Plan</button>
+    </article>
+    <article class="card plan best">
+      <span class="ribbon y">BEST VALUE</span>
+      <h3>Yearly Plan</h3>
+      <div class="price">Rs. 25000</div>
+      <ul><li>Full Access</li><li>Personal Trainer</li><li>Diet Plan FREE</li></ul>
+      <button class="btn pick" data-plan="Yearly Plan - Rs. 25000">Join This Plan</button>
+    </article>
+  </div>
+</section>
+
+<section id="timing" class="alt">
+  <h2 class="title">GYM TIMING</h2>
+  <div class="grid g4">
+    <div class="card time"><h3>Morning</h3><p>6 AM - 11 AM</p></div>
+    <div class="card time"><h3>Evening</h3><p>4 PM - 11 PM</p></div>
+    <div class="card time"><h3>Friday</h3><p>4 PM - 9 PM</p></div>
+    <div class="card time"><h3>Separate Timing</h3><p>Available</p></div>
+  </div>
+</section>
+
+<section id="bmi">
+  <h2 class="title">BMI CALCULATOR</h2>
+  <form class="box" id="bmiForm">
+    <label>Height (feet)<input type="number" id="ht" step="0.1" min="3" max="8" placeholder="e.g. 5.8" required></label>
+    <label>Weight (kg)<input type="number" id="wt" step="0.1" min="20" max="300" placeholder="e.g. 70" required></label>
+    <button class="btn" type="submit">Calculate BMI</button>
+    <div class="result" id="bmiOut" aria-live="polite"></div>
+    <a class="btn btn-wa" id="bmiWa" href="#" target="_blank" rel="noopener" hidden>Get FREE Diet Plan on WhatsApp</a>
+  </form>
+</section>
+
+<section id="join" class="alt">
+  <h2 class="title">JOIN NOW</h2>
+  <form class="box" id="joinForm">
+    <label>Name<input type="text" id="jn" placeholder="Your name" required></label>
+    <label>Phone Number<input type="tel" id="jp" placeholder="03XX XXXXXXX" pattern="[0-9+ \-]{10,15}" required></label>
+    <label>Goal
+      <select id="jg" required>
+        <option value="">Select goal</option>
+        <option>Weight Loss</option><option>Muscle Gain</option><option>Fitness</option>
+      </select>
+    </label>
+    <label>Select Plan
+      <select id="jpl" required>
+        <option value="">Select plan</option>
+        <option>Monthly Plan - Rs. 3000</option>
+        <option>3 Months Plan - Rs. 7500</option>
+        <option>Yearly Plan - Rs. 25000</option>
+      </select>
+    </label>
+    <button class="btn" type="submit">Book FREE Trial on WhatsApp</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2 class="title">CONTACT US</h2>
+  <div class="grid g3">
+    <div class="card time"><h3>Call / WhatsApp</h3><p><a href="tel:03307036629">03307036629</a></p></div>
+    <div class="card time"><h3>Location</h3><p>Near Police Choki, Bhabra Road, Halalpur</p></div>
+    <div class="card time"><h3>Free Trial</h3><p>Your first day is on us.</p></div>
+  </div>
+  <div class="center"><a class="btn btn-wa" href="https://wa.me/923307036629" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</section>
+
+<footer>© POWER HOUSE GYM • No Pain, No Gain • WhatsApp: 0330 7036629</footer>
+
+<button class="ai-fab" id="aiFab" aria-label="Open AI Gym Assistant">🤖 AI Gym Assistant</button>
+<a class="wa-fab" href="https://wa.me/923307036629" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4c-1-1.500-1.500-3.300-1.500-5.100C5.600 9.700 10.300 5.200 16 5.200s10.400 4.500 10.400 10.300S21.700 25.800 16 25.800zm5.700-7.800c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.300-.5-2.500-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.300 5.200 4.600.7.300 1.300.5 1.700.6.700.2 1.400.2 1.900.1.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<div class="chat" id="chat" role="dialog" aria-label="AI Gym Assistant" hidden>
+  <div class="chat-head"><span>🤖 AI Gym Assistant</span><button id="chatClose" aria-label="Close chat">✕</button></div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="quick" id="quick"></div>
+  <form class="chat-in" id="chatForm">
+    <input id="chatInput" type="text" placeholder="Yahan likhein..." autocomplete="off">
+    <button type="submit" aria-label="Send">➤</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
